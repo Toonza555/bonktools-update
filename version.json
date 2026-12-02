@@ -1,12 +1,53 @@
 {
  "schema": 1,
- "versionCode": 75,
- "versionName": "1.0.75",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-75/BONKTOOLS.apk",
- "sha256": "13a77e43884c8026fa1202b8ae0668c4c03812d5333a6262f4b32c5ec99dc92a",
- "size": 25467620,
- "published": "2026-12-02T12:37:53Z",
+ "versionCode": 76,
+ "versionName": "1.0.76",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-76/BONKTOOLS.apk",
+ "sha256": "ad4da805de238bd778b48c8e477448aca270e043231f33e38a5423b60e7ef962",
+ "size": 25485828,
+ "published": "2026-12-02T12:50:22Z",
  "changelog": [
+  {
+   "id": "2026-12-02-stream-decoder",
+   "date": "2026-12-02",
+   "notes": {
+    "th": [
+     "แก้อาการค้างที่ \"กำลังเชื่อมต่อจอ…\" บนบางเครื่อง: ถ้าภาพไม่ขึ้นภายใน 6 วินาที แอปจะเปลี่ยนไปใช้ตัวถอดรหัสวิดีโอตัวอื่นเอง (ฮาร์ดแวร์แบบไม่ใช้ low-latency แล้วจึงซอฟต์แวร์) และจำตัวที่ใช้ได้ไว้ใช้ครั้งต่อไป",
+     "ขอเฟรมหลักทันทีที่เชื่อมต่อ ภาพจึงขึ้นเร็วขึ้น และปัดขนาดจอเครื่องเสมือนเป็นเลขคู่ (ขนาดเลขคี่ทำให้บางเครื่องไม่มีภาพเลย)",
+     "รายงานปัญหาบอกตัวถอดรหัสที่ใช้ได้และตัวที่ลองล่าสุด"
+    ],
+    "en": [
+     "Fixed getting stuck on \"Connecting to screen…\" on some phones: if no picture shows within 6 seconds the app switches to another video decoder by itself (hardware without the low-latency hint, then software) and remembers the one that works",
+     "Asks for a key frame as soon as it connects so the picture comes up sooner, and rounds machine screen sizes to even numbers (odd sizes gave some phones no picture at all)",
+     "The problem report shows the working decoder and the last one tried"
+    ],
+    "zh": [
+     "修复部分手机卡在“正在连接屏幕…”：若 6 秒内没有画面，应用会自动换用其他视频解码器（先硬件不带低延迟，再软件），并记住可用的那个",
+     "连接后立即请求关键帧，画面更快出现；虚拟机屏幕尺寸取偶数（奇数尺寸会让部分手机完全没有画面）",
+     "问题报告显示可用的解码器和最后尝试的解码器"
+    ],
+    "id": [
+     "Memperbaiki macet di \"Menghubungkan layar…\" pada beberapa ponsel: jika gambar tidak muncul dalam 6 detik, aplikasi beralih sendiri ke dekoder video lain (hardware tanpa low-latency, lalu software) dan mengingat yang berhasil",
+     "Meminta key frame begitu tersambung sehingga gambar muncul lebih cepat, dan ukuran layar mesin dibulatkan ke angka genap (ukuran ganjil membuat beberapa ponsel tanpa gambar)",
+     "Laporan masalah menampilkan dekoder yang berhasil dan yang terakhir dicoba"
+    ],
+    "vi": [
+     "Sửa lỗi kẹt ở \"Đang kết nối màn hình…\" trên một số máy: nếu không có hình trong 6 giây, ứng dụng tự chuyển sang bộ giải mã video khác (phần cứng không low-latency, rồi phần mềm) và nhớ bộ dùng được",
+     "Yêu cầu khung hình chính ngay khi kết nối nên hình lên nhanh hơn, và làm tròn kích thước màn hình máy ảo thành số chẵn (số lẻ khiến vài máy không có hình)",
+     "Báo cáo sự cố hiển thị bộ giải mã dùng được và bộ thử gần nhất"
+    ],
+    "lo": [
+     "ແກ້ອາການຄ້າງທີ່ \"ກຳລັງເຊື່ອມຕໍ່ຈໍ…\" ໃນບາງເຄື່ອງ: ຖ້າພາບບໍ່ຂຶ້ນພາຍໃນ 6 ວິນາທີ ແອັບຈະປ່ຽນໄປໃຊ້ຕົວຖອດລະຫັດວິດີໂອຕົວອື່ນເອງ ແລະ ຈື່ຕົວທີ່ໃຊ້ໄດ້ໄວ້",
+     "ຂໍເຟຣມຫຼັກທັນທີທີ່ເຊື່ອມຕໍ່ ພາບຈຶ່ງຂຶ້ນໄວຂຶ້ນ ແລະ ປັດຂະໜາດຈໍເຄື່ອງສະເໝືອນເປັນເລກຄູ່",
+     "ລາຍງານບັນຫາບອກຕົວຖອດລະຫັດທີ່ໃຊ້ໄດ້ ແລະ ຕົວທີ່ລອງລ່າສຸດ"
+    ],
+    "my": [
+     "အချို့ဖုန်းတွင် \"မျက်နှာပြင် ချိတ်ဆက်နေသည်…\" တွင် ရပ်နေခြင်းကို ပြင်ပြီး: ၆ စက္ကန့်အတွင်း ပုံမပေါ်လျှင် app က အခြား video decoder သို့ အလိုအလျောက် ပြောင်းပြီး အလုပ်လုပ်သည့်တစ်ခုကို မှတ်ထားသည်",
+     "ချိတ်ဆက်သည်နှင့် key frame တောင်းသဖြင့် ပုံ ပိုမြန်စွာ ပေါ်သည်၊ စက်မျက်နှာပြင်အရွယ်အစားကို စုံကိန်းသို့ ပြောင်းထားသည်",
+     "ပြဿနာအစီရင်ခံစာတွင် အလုပ်လုပ်သော decoder နှင့် နောက်ဆုံးစမ်းခဲ့သည့် decoder ကို ပြသည်"
+    ]
+   }
+  },
   {
    "id": "2026-12-02-adb-reliability",
    "date": "2026-12-02",
@@ -331,54 +372,6 @@
      "floating window ကို မျက်နှာပြင် အောက်တစ်ဝက်သို့ ဆွဲချနိုင်ပြီ (အရင်က မျက်နှာပြင်အရွယ်ကို အလျားလိုက်ဟု မှားဖတ်ခဲ့သဖြင့် အပေါ်တစ်ဝက်တွင်သာ ရှိနေခဲ့သည်)",
      "ဂိမ်းထဲရှိမရှိ စစ်ရာတွင် ဒုတိယအထောက်အထား: game server ချိတ်ဆက်မှု မမြင်ရသော်လည်း ဂိမ်းကစားနေမှသာရှိသော ဒေတာကို ဆက်တိုက်လက်ခံနေလျှင် ဂိမ်းထဲရှိသည်ဟု ယူဆပြီး rejoin မလုပ်ပါ",
      "\"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် အကောင့်တစ်ခုချင်း ဒေတာ အဝင်အထွက်ကိုလည်း ပြသည်"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-ingame-check",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "ตรวจว่าอยู่ในเกมแม่นขึ้น: ระบุตัวแอปจากโปรเซสที่รันอยู่จริงทุกรอบ แก้ปัญหาโคลนที่ลบแล้วสร้างใหม่ถูกมองว่าไม่ได้อยู่ในเกมแล้วโดนรีจอยน์วนซ้ำ",
-     "นับการเชื่อมต่อกับเครือข่ายของ Roblox เองด้วย (เซิร์ฟเวอร์ relay) ไม่ใช่แค่พอร์ต 49152-65535",
-     "ใหม่: ตั้งค่า > วิธีตรวจว่าหลุด > \"ดูสิ่งที่ระบบตรวจเจอ\" เห็นทีละบัญชีว่าเชื่อมต่อเซิร์ฟเวอร์เกมอยู่ไหม คัดลอกส่งให้ผู้พัฒนาได้ และอยู่ในรายงานปัญหาด้วย",
-     "แท็บคลาวด์มีปุ่ม \"เปิดทุกเครื่องเป็นหน้าต่างลอย\" ให้เห็นชัด หน้าต่างลอยของแอปไม่จำกัดจำนวนเหมือนของ Xiaomi"
-    ],
-    "en": [
-     "More accurate in-game check: the app is identified from its running process every round, fixing clones that were deleted and recreated being seen as out of game and rejoined over and over",
-     "Connections to Roblox's own networks (relay servers) now count too, not only ports 49152-65535",
-     "New: Settings > How drops are detected > \"See what the checks see\" shows per account whether it is connected to a game server; can be copied for the developer and is in problem reports",
-     "The Cloud tab has a clear \"Open every machine as a floating window\" button. The app's floating windows have no limit like Xiaomi's"
-    ],
-    "zh": [
-     "更准确的游戏内检测：每轮都从正在运行的进程识别应用，修复删除后重建的克隆被误判为不在游戏中而反复重连的问题",
-     "连接到 Roblox 自有网络（中继服务器）也会计入，不再只看 49152-65535 端口",
-     "新增：设置 > 掉线检测方式 > “查看检测到的内容”，逐个账号显示是否连接游戏服务器，可复制给开发者，也包含在问题报告中",
-     "云端标签页有明显的“将所有机器打开为悬浮窗”按钮。应用自己的悬浮窗不像小米那样有数量限制"
-    ],
-    "id": [
-     "Cek dalam game lebih akurat: aplikasi dikenali dari proses yang berjalan setiap putaran, memperbaiki klon yang dihapus lalu dibuat ulang dianggap tidak di game dan di-rejoin terus",
-     "Koneksi ke jaringan milik Roblox (server relay) kini ikut dihitung, bukan hanya port 49152-65535",
-     "Baru: Pengaturan > Cara deteksi putus > \"Lihat yang terlihat oleh pengecekan\" menampilkan tiap akun terhubung ke server game atau tidak; bisa disalin untuk pengembang dan ada di laporan masalah",
-     "Tab Cloud punya tombol \"Buka semua mesin sebagai jendela mengambang\" yang jelas. Jendela mengambang aplikasi tidak dibatasi seperti milik Xiaomi"
-    ],
-    "vi": [
-     "Kiểm tra trong game chính xác hơn: nhận diện ứng dụng từ tiến trình đang chạy mỗi vòng, sửa lỗi bản sao bị xóa rồi tạo lại bị coi là không trong game và bị vào lại liên tục",
-     "Kết nối tới mạng riêng của Roblox (máy chủ relay) cũng được tính, không chỉ cổng 49152-65535",
-     "Mới: Cài đặt > Cách phát hiện rớt > \"Xem những gì hệ thống thấy\" cho biết từng tài khoản có kết nối máy chủ game không; sao chép gửi nhà phát triển được và có trong báo cáo lỗi",
-     "Tab Đám mây có nút \"Mở mọi máy thành cửa sổ nổi\" rõ ràng. Cửa sổ nổi của ứng dụng không bị giới hạn như của Xiaomi"
-    ],
-    "lo": [
-     "ກວດວ່າຢູ່ໃນເກມແມ່ນຂຶ້ນ: ລະບຸໂຕແອັບຈາກໂປຣເຊສທີ່ແລ່ນຢູ່ແທ້ທຸກຮອບ ແກ້ບັນຫາໂຄລນທີ່ລຶບແລ້ວສ້າງໃໝ່ຖືກມອງວ່າບໍ່ໄດ້ຢູ່ໃນເກມແລ້ວໂດນຣີຈອຍວົນຊ້ຳ",
-     "ນັບການເຊື່ອມຕໍ່ກັບເຄືອຂ່າຍຂອງ Roblox ເອງດ້ວຍ (ເຊີບເວີ relay) ບໍ່ແມ່ນແຕ່ພອດ 49152-65535",
-     "ໃໝ່: ຕັ້ງຄ່າ > ວິທີກວດວ່າຫຼຸດ > \"ເບິ່ງສິ່ງທີ່ລະບົບກວດເຫັນ\" ເຫັນແຕ່ລະບັນຊີວ່າເຊື່ອມຕໍ່ເຊີບເວີເກມຢູ່ບໍ່ ສຳເນົາສົ່ງໃຫ້ຜູ້ພັດທະນາໄດ້ ແລະ ຢູ່ໃນລາຍງານບັນຫາດ້ວຍ",
-     "ແທັບຄລາວມີປຸ່ມ \"ເປີດທຸກເຄື່ອງເປັນໜ້າຕ່າງລອຍ\" ໃຫ້ເຫັນຊັດ ໜ້າຕ່າງລອຍຂອງແອັບບໍ່ຈຳກັດຈຳນວນຄືຂອງ Xiaomi"
-    ],
-    "my": [
-     "ဂိမ်းထဲရှိမရှိ ပိုတိကျစွာ စစ်သည်: အဝိုင်းတိုင်း run နေသော process မှ app ကို ခွဲခြားပြီး ဖျက်ပြီးပြန်လုပ်ထားသော clone ကို ဂိမ်းထဲမရှိဟု ထင်၍ rejoin ထပ်ခါထပ်ခါ လုပ်ခြင်းကို ပြင်သည်",
-     "Roblox ၏ ကိုယ်ပိုင်ကွန်ရက် (relay server) နှင့် ချိတ်ဆက်မှုကိုလည်း ရေတွက်သည်၊ port 49152-65535 သာ မဟုတ်တော့ပါ",
-     "အသစ်: Settings > ပြတ်တာကို စစ်ပုံ > \"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် အကောင့်တစ်ခုချင်း game server နှင့် ချိတ်ထားသလား ပြသည်၊ developer ထံ ကူးပို့နိုင်ပြီး ပြဿနာအစီရင်ခံစာတွင်လည်း ပါသည်",
-     "Cloud tab တွင် \"စက်အားလုံးကို floating window အဖြစ် ဖွင့်ရန်\" ခလုတ် ရှင်းရှင်းလင်းလင်း ရှိသည်။ app ၏ floating window သည် Xiaomi ကဲ့သို့ အရေအတွက် မကန့်သတ်ပါ"
     ]
    }
   }
