@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "versionCode": 76,
- "versionName": "1.0.76",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-76/BONKTOOLS.apk",
- "sha256": "ad4da805de238bd778b48c8e477448aca270e043231f33e38a5423b60e7ef962",
+ "versionCode": 77,
+ "versionName": "1.0.77",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-77/BONKTOOLS.apk",
+ "sha256": "ec0f267101d488e592678104e6c882d955884dc46469924c8a613138e1ac6291",
  "size": 25485828,
- "published": "2026-12-02T12:50:22Z",
+ "published": "2026-12-02T13:05:33Z",
  "changelog": [
   {
    "id": "2026-12-02-stream-decoder",
