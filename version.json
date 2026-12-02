@@ -1,12 +1,53 @@
 {
  "schema": 1,
- "versionCode": 74,
- "versionName": "1.0.74",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-74/BONKTOOLS.apk",
- "sha256": "fe756a49aa6a2ddb5e381015c424aefd59282c11756a1ded4bba69543964d934",
- "size": 25465980,
- "published": "2026-11-24T10:53:54Z",
+ "versionCode": 75,
+ "versionName": "1.0.75",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-75/BONKTOOLS.apk",
+ "sha256": "13a77e43884c8026fa1202b8ae0668c4c03812d5333a6262f4b32c5ec99dc92a",
+ "size": 25467620,
+ "published": "2026-12-02T12:37:53Z",
  "changelog": [
+  {
+   "id": "2026-12-02-adb-reliability",
+   "date": "2026-12-02",
+   "notes": {
+    "th": [
+     "ปรับปรุง ADB ในตัวให้เสถียรขึ้น: ขอ Wi-Fi multicast lock ตอนค้นหาพอร์ตผ่าน mDNS ซึ่งเป็นสาเหตุหลักที่หลายรอม (เช่น MIUI/HyperOS) หาบริการจับคู่/พอร์ตเชื่อมต่อไม่เจอ ทั้งที่ Shizuku ใช้ได้",
+     "จำพอร์ต loopback ที่เชื่อมต่อสำเร็จไว้ แล้วต่อซ้ำเองได้โดยไม่ต้องใช้ mDNS/ไวไฟ (ช่วยให้ต่อใหม่บนเน็ตมือถือได้ด้วย)",
+     "รายงานปัญหาเพิ่มส่วน ADB ในตัว บอกว่าติดขั้นไหน (จับคู่ / หาพอร์ต / เชื่อมต่อ) เพื่อหาสาเหตุได้ง่ายขึ้น"
+    ],
+    "en": [
+     "Built-in ADB is more reliable: it now holds a Wi-Fi multicast lock while finding the port over mDNS — the main reason many ROMs (e.g. MIUI/HyperOS) couldn't find the pairing/connect service even though Shizuku works",
+     "Remembers the loopback port of a successful connection and reconnects without mDNS/Wi-Fi (also helps reconnect on mobile data)",
+     "The problem report now has a built-in ADB section showing which stage fails (pairing / finding the port / connecting)"
+    ],
+    "zh": [
+     "内置 ADB 更稳定：通过 mDNS 查找端口时现在会持有 Wi-Fi 组播锁——这是许多 ROM（如 MIUI/HyperOS）即便 Shizuku 可用却找不到配对/连接服务的主要原因",
+     "记住成功连接的 loopback 端口，无需 mDNS/Wi-Fi 即可自动重连（也有助于在移动数据下重连）",
+     "问题报告新增内置 ADB 部分，显示卡在哪一步（配对 / 查找端口 / 连接），便于排查"
+    ],
+    "id": [
+     "ADB bawaan lebih andal: kini menahan Wi-Fi multicast lock saat mencari port lewat mDNS — penyebab utama banyak ROM (mis. MIUI/HyperOS) tidak menemukan layanan pairing/koneksi padahal Shizuku bisa",
+     "Mengingat port loopback dari koneksi yang berhasil dan menyambung ulang tanpa mDNS/Wi-Fi (juga membantu menyambung ulang di data seluler)",
+     "Laporan masalah kini punya bagian ADB bawaan yang menunjukkan tahap mana yang gagal (pairing / cari port / koneksi)"
+    ],
+    "vi": [
+     "ADB tích hợp ổn định hơn: nay giữ Wi-Fi multicast lock khi tìm cổng qua mDNS — lý do chính khiến nhiều ROM (vd MIUI/HyperOS) không tìm thấy dịch vụ ghép nối/kết nối dù Shizuku vẫn chạy",
+     "Ghi nhớ cổng loopback của lần kết nối thành công và tự kết nối lại mà không cần mDNS/Wi-Fi (cũng giúp kết nối lại trên dữ liệu di động)",
+     "Báo cáo sự cố nay có mục ADB tích hợp cho biết hỏng ở bước nào (ghép nối / tìm cổng / kết nối)"
+    ],
+    "lo": [
+     "ປັບປຸງ ADB ໃນຕົວໃຫ້ໝັ້ນຄົງຂຶ້ນ: ດຽວນີ້ຖື Wi-Fi multicast lock ຕອນຄົ້ນຫາພອດຜ່ານ mDNS ເຊິ່ງເປັນສາເຫດຫຼັກທີ່ຫຼາຍຣອມ (ເຊັ່ນ MIUI/HyperOS) ຫາບໍລິການຈັບຄູ່/ພອດເຊື່ອມຕໍ່ບໍ່ເຫັນ ທັງໆທີ່ Shizuku ໃຊ້ໄດ້",
+     "ຈື່ພອດ loopback ທີ່ເຊື່ອມຕໍ່ສຳເລັດ ແລ້ວຕໍ່ຄືນເອງໄດ້ໂດຍບໍ່ຕ້ອງໃຊ້ mDNS/ໄວໄຟ (ຊ່ວຍໃຫ້ຕໍ່ຄືນເທິງເນັດມືຖືໄດ້ນຳ)",
+     "ລາຍງານບັນຫາເພີ່ມສ່ວນ ADB ໃນຕົວ ບອກວ່າຕິດຂັ້ນໃດ (ຈັບຄູ່ / ຫາພອດ / ເຊື່ອມຕໍ່)"
+    ],
+    "my": [
+     "တွင်းပါ ADB ပိုတည်ငြိမ်လာသည်: mDNS ဖြင့် port ရှာစဉ် ယခု Wi-Fi multicast lock ကိုင်ထားသည် — Shizuku အလုပ်လုပ်သော်လည်း ROM အများ (ဥပမာ MIUI/HyperOS) က pairing/connect service ရှာမတွေ့ရခြင်း၏ အဓိကအကြောင်းရင်း",
+     "အောင်မြင်သော ချိတ်ဆက်မှု၏ loopback port ကို မှတ်ထားပြီး mDNS/Wi-Fi မလိုဘဲ ပြန်ချိတ်ဆက်သည် (mobile data ပေါ်တွင်လည်း ပြန်ချိတ်ရန် အထောက်အကူ)",
+     "ပြဿနာအစီရင်ခံစာတွင် တွင်းပါ ADB အပိုင်း ပါလာပြီး ဘယ်အဆင့်မှာ ကျရှုံးသည်ကို ပြသည် (pairing / port ရှာ / ချိတ်ဆက်)"
+    ]
+   }
+  },
   {
    "id": "2026-11-24-cookie-login",
    "date": "2026-11-24",
@@ -338,40 +379,6 @@
      "Roblox ၏ ကိုယ်ပိုင်ကွန်ရက် (relay server) နှင့် ချိတ်ဆက်မှုကိုလည်း ရေတွက်သည်၊ port 49152-65535 သာ မဟုတ်တော့ပါ",
      "အသစ်: Settings > ပြတ်တာကို စစ်ပုံ > \"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် အကောင့်တစ်ခုချင်း game server နှင့် ချိတ်ထားသလား ပြသည်၊ developer ထံ ကူးပို့နိုင်ပြီး ပြဿနာအစီရင်ခံစာတွင်လည်း ပါသည်",
      "Cloud tab တွင် \"စက်အားလုံးကို floating window အဖြစ် ဖွင့်ရန်\" ခလုတ် ရှင်းရှင်းလင်းလင်း ရှိသည်။ app ၏ floating window သည် Xiaomi ကဲ့သို့ အရေအတွက် မကန့်သတ်ပါ"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-update-fresh",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "กดอัปเดตแล้วจะได้เวอร์ชันล่าสุดเสมอ ไม่ใช่เวอร์ชันที่เช็กไว้เมื่อหลายชั่วโมงก่อน และเปิดแอปจะเช็กใหม่ทุก 15 นาที",
-     "หน้าต่างอัปเดตบอกวิธีติดตั้งถูกต้องตามสิทธิ์ที่เชื่อมอยู่ตอนนั้น"
-    ],
-    "en": [
-     "Tapping Update always gets the newest version, not the one found hours earlier, and opening the app checks again after 15 minutes",
-     "The update window shows the right install method for the access that is connected at the time"
-    ],
-    "zh": [
-     "点击更新时总是获取最新版本，而不是几小时前查到的版本；打开应用时每 15 分钟重新检查",
-     "更新窗口会根据当前连接的权限显示正确的安装方式"
-    ],
-    "id": [
-     "Mengetuk Perbarui selalu mendapat versi terbaru, bukan versi yang ditemukan berjam-jam sebelumnya; membuka aplikasi cek ulang setelah 15 menit",
-     "Jendela pembaruan menampilkan cara pemasangan yang benar sesuai akses yang terhubung saat itu"
-    ],
-    "vi": [
-     "Nhấn Cập nhật luôn lấy bản mới nhất, không phải bản đã thấy từ mấy giờ trước; mở ứng dụng sẽ kiểm tra lại sau 15 phút",
-     "Cửa sổ cập nhật hiện đúng cách cài theo quyền đang kết nối lúc đó"
-    ],
-    "lo": [
-     "ກົດອັບເດດແລ້ວຈະໄດ້ເວີຊັນລ່າສຸດສະເໝີ ບໍ່ແມ່ນເວີຊັນທີ່ກວດໄວ້ເມື່ອຫຼາຍຊົ່ວໂມງກ່ອນ ແລະ ເປີດແອັບຈະກວດໃໝ່ທຸກ 15 ນາທີ",
-     "ໜ້າຕ່າງອັບເດດບອກວິທີຕິດຕັ້ງຖືກຕ້ອງຕາມສິດທີ່ເຊື່ອມຢູ່ຕອນນັ້ນ"
-    ],
-    "my": [
-     "Update နှိပ်လျှင် နာရီများစွာ အရင်က တွေ့ခဲ့သော ဗားရှင်းမဟုတ်ဘဲ နောက်ဆုံးဗားရှင်းကို အမြဲရမည်၊ app ဖွင့်လျှင် ၁၅ မိနစ်ကြာပြီးနောက် ပြန်စစ်မည်",
-     "အပ်ဒိတ် window သည် ထိုအချိန် ချိတ်ထားသော ခွင့်ပြုချက်အလိုက် ထည့်သွင်းပုံကို မှန်ကန်စွာ ပြသည်"
     ]
    }
   }
