@@ -1,12 +1,87 @@
 {
  "schema": 1,
- "versionCode": 77,
- "versionName": "1.0.77",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-77/BONKTOOLS.apk",
- "sha256": "ec0f267101d488e592678104e6c882d955884dc46469924c8a613138e1ac6291",
- "size": 25485828,
- "published": "2026-12-02T13:05:33Z",
+ "versionCode": 79,
+ "versionName": "1.0.79",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-79/BONKTOOLS.apk",
+ "sha256": "df1215579f74a0652b8e062ce997201ce577c3d6a67c1f138df7178c05230c34",
+ "size": 25488252,
+ "published": "2026-12-19T18:17:21Z",
  "changelog": [
+  {
+   "id": "2026-12-20-host-cloud-root",
+   "date": "2026-12-20",
+   "notes": {
+    "th": [
+     "แก้เครื่องคลาวด์ (เช่น Pixel 4 Android 10 แบบ root) ค้างที่ \"โฮสต์ยังโหลดไม่เสร็จ\" ตลอด: แอปเคยนับ app_process ของระบบคลาวด์เองว่าเป็นโฮสต์ของเรา เลยรอไปเรื่อย ๆ ไม่ตรวจและไม่เริ่มใหม่ ตอนนี้นับเฉพาะโปรเซสของ BONKTOOLS จริง",
+     "ถ้า su ปิด bootstrap ทันทีหลังเริ่ม แอปจะเปลี่ยนไปเริ่มแบบ root แล้วให้โฮสต์ลดสิทธิ์เป็น shell เอง",
+     "รายงานปัญหาแสดงเฉพาะโปรเซสของ BONKTOOLS และบอกจำนวน app_process อื่นแยกไว้"
+    ],
+    "en": [
+     "Fixed cloud phones (e.g. a rooted Pixel 4 on Android 10) stuck on \"Host is still loading\": the app counted the cloud phone's own app_process agents as our host, so it waited forever and never checked or restarted. It now counts only BONKTOOLS processes",
+     "If su closes bootstrap right after it starts, the app starts it as root instead and lets the host step down to shell by itself",
+     "The problem report lists only BONKTOOLS processes and counts other app_process separately"
+    ],
+    "zh": [
+     "修复云手机（如 root 的 Pixel 4 Android 10）一直卡在“主机仍在加载”：应用曾把云手机自身的 app_process 当作我们的主机，因此一直等待，不检查也不重启。现在只统计 BONKTOOLS 的进程",
+     "若 su 在 bootstrap 启动后立即将其关闭，应用会改为以 root 启动并让主机自行降为 shell",
+     "问题报告只列出 BONKTOOLS 的进程，并另外统计其他 app_process"
+    ],
+    "id": [
+     "Memperbaiki ponsel cloud (mis. Pixel 4 Android 10 yang di-root) yang macet di \"Host masih memuat\": aplikasi menghitung agen app_process milik ponsel cloud sebagai host kita, sehingga menunggu terus. Kini hanya proses BONKTOOLS yang dihitung",
+     "Jika su menutup bootstrap tepat setelah dimulai, aplikasi memulainya sebagai root dan host turun ke shell sendiri",
+     "Laporan masalah hanya menampilkan proses BONKTOOLS dan menghitung app_process lain terpisah"
+    ],
+    "vi": [
+     "Sửa máy ảo đám mây (vd Pixel 4 Android 10 đã root) kẹt ở \"Máy chủ vẫn đang tải\": ứng dụng từng đếm app_process của chính máy đám mây là máy chủ của ta nên chờ mãi. Nay chỉ đếm tiến trình của BONKTOOLS",
+     "Nếu su đóng bootstrap ngay khi khởi động, ứng dụng khởi động bằng root và để máy chủ tự hạ xuống shell",
+     "Báo cáo sự cố chỉ liệt kê tiến trình BONKTOOLS và đếm riêng app_process khác"
+    ],
+    "lo": [
+     "ແກ້ເຄື່ອງຄລາວ (ເຊັ່ນ Pixel 4 Android 10 ແບບ root) ຄ້າງທີ່ \"ໂຮສຍັງໂຫຼດບໍ່ແລ້ວ\": ດຽວນີ້ນັບສະເພາະໂປຣເຊສຂອງ BONKTOOLS",
+     "ຖ້າ su ປິດ bootstrap ທັນທີ ແອັບຈະເລີ່ມແບບ root ແລ້ວໃຫ້ໂຮສລົດສິດເອງ",
+     "ລາຍງານບັນຫາສະແດງສະເພາະໂປຣເຊສຂອງ BONKTOOLS"
+    ],
+    "my": [
+     "cloud ဖုန်းများ (ဥပမာ root လုပ်ထားသော Pixel 4 Android 10) \"Host ဖွင့်နေဆဲ\" တွင် ရပ်နေခြင်းကို ပြင်ပြီး: ယခု BONKTOOLS process များကိုသာ ရေတွက်သည်",
+     "su က bootstrap ကို ချက်ချင်းပိတ်လျှင် app က root ဖြင့် စတင်ပြီး host ကို shell သို့ ကိုယ်တိုင် အခွင့်လျှော့စေသည်",
+     "ပြဿနာအစီရင်ခံစာတွင် BONKTOOLS process များကိုသာ ပြသည်"
+    ]
+   }
+  },
+  {
+   "id": "2026-12-19-host-android17",
+   "date": "2026-12-19",
+   "notes": {
+    "th": [
+     "แก้ BONK Bootstrap เปิดไม่ขึ้นบน Samsung และ Android 17 (\"โฮสต์เปิดไม่ขึ้น\"): ตั้งค่า ConfigurationController ให้ระบบก่อนสร้าง system context แบบเดียวกับ scrcpy ซึ่งบน Samsung ถ้าไม่มีจะพังทันที",
+     "รายงานปัญหาบอกสาเหตุจริงของการพัง แทนบรรทัด \"... 5 more\" ที่ไม่มีความหมาย"
+    ],
+    "en": [
+     "Fixed BONK Bootstrap not starting on Samsung and Android 17 (\"Host did not start\"): the host now sets up a ConfigurationController before creating the system context, as scrcpy does; Samsung crashes without it",
+     "The problem report now shows the real cause of the crash instead of a meaningless \"... 5 more\" line"
+    ],
+    "zh": [
+     "修复 BONK Bootstrap 在三星和 Android 17 上无法启动（“主机未能启动”）：与 scrcpy 一样，先设置 ConfigurationController 再创建系统上下文，三星缺少它会立即崩溃",
+     "问题报告显示崩溃的真实原因，而不是无意义的“... 5 more”"
+    ],
+    "id": [
+     "Memperbaiki BONK Bootstrap tidak mau berjalan di Samsung dan Android 17 (\"Host tidak menyala\"): host kini menyiapkan ConfigurationController sebelum membuat system context, seperti scrcpy; Samsung langsung crash tanpanya",
+     "Laporan masalah kini menampilkan penyebab crash yang sebenarnya, bukan baris \"... 5 more\""
+    ],
+    "vi": [
+     "Sửa BONK Bootstrap không khởi động trên Samsung và Android 17 (\"Máy chủ không khởi động\"): máy chủ nay thiết lập ConfigurationController trước khi tạo system context như scrcpy; Samsung sẽ crash nếu thiếu",
+     "Báo cáo sự cố nay hiện nguyên nhân crash thật thay cho dòng \"... 5 more\""
+    ],
+    "lo": [
+     "ແກ້ BONK Bootstrap ເປີດບໍ່ຂຶ້ນໃນ Samsung ແລະ Android 17: ຕັ້ງ ConfigurationController ກ່ອນສ້າງ system context ຄືກັບ scrcpy",
+     "ລາຍງານບັນຫາບອກສາເຫດແທ້ຂອງການພັງ ແທນແຖວ \"... 5 more\""
+    ],
+    "my": [
+     "Samsung နှင့် Android 17 တွင် BONK Bootstrap မစတင်ခြင်းကို ပြင်ပြီး: scrcpy ကဲ့သို့ system context မဖန်တီးမီ ConfigurationController ကို သတ်မှတ်သည်",
+     "ပြဿနာအစီရင်ခံစာတွင် \"... 5 more\" အစား crash ၏ တကယ့်အကြောင်းရင်းကို ပြသည်"
+    ]
+   }
+  },
   {
    "id": "2026-12-02-stream-decoder",
    "date": "2026-12-02",
@@ -297,81 +372,6 @@
     "my": [
      "ဂိမ်းထဲရှိနေသော်လည်း \"ဖွင့်ထားသည်\" ဟုပြပြီး rejoin ခံရသော အကောင့်များကို ပြင်သည်: Roblox အချို့သည် server လိပ်စာ မပြသော လမ်းကြောင်းဖြင့် ကစားသဖြင့် app လက်ခံသော ဒေတာပမာဏကို ကြည့်သည်",
      "ဖုန်းက ထိုကိန်းဂဏန်းကို မပြလျှင် \"ချိတ်ဆက်မှု မမြင်ရ\" ဟူ၍ ထိုအကောင့်များကို rejoin မလုပ်တော့ပါ၊ disconnect window နှင့် app ပိတ်ခြင်းကို ဆက်ဖမ်းနိုင်သည်"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-app-processes",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "ตรวจการเชื่อมต่อของทุกโปรเซสของ Roblox (เช่น :isolate) ไม่ใช่แค่โปรเซสหลัก",
-     "\"ดูสิ่งที่ระบบตรวจเจอ\" แสดงการเชื่อมต่อของโปรเซสอื่นที่คุยกับเซิร์ฟเวอร์ด้วย เพื่อหาสาเหตุได้ครบ"
-    ],
-    "en": [
-     "The game-connection check covers every Roblox process (such as :isolate), not only the main one",
-     "\"See what the checks see\" also lists other processes talking to servers, to find the cause"
-    ],
-    "zh": [
-     "游戏连接检测覆盖 Roblox 的所有进程（如 :isolate），而不只是主进程",
-     "“查看检测到的内容”也会列出其他与服务器通信的进程，便于找出原因"
-    ],
-    "id": [
-     "Cek koneksi game mencakup semua proses Roblox (seperti :isolate), bukan hanya proses utama",
-     "\"Lihat yang terlihat oleh pengecekan\" juga menampilkan proses lain yang berkomunikasi dengan server untuk menemukan penyebab"
-    ],
-    "vi": [
-     "Kiểm tra kết nối game bao gồm mọi tiến trình của Roblox (như :isolate), không chỉ tiến trình chính",
-     "\"Xem những gì hệ thống thấy\" còn liệt kê tiến trình khác đang nói chuyện với máy chủ để tìm nguyên nhân"
-    ],
-    "lo": [
-     "ກວດການເຊື່ອມຕໍ່ຂອງທຸກໂປຣເຊສຂອງ Roblox (ເຊັ່ນ :isolate) ບໍ່ແມ່ນແຕ່ໂປຣເຊສຫຼັກ",
-     "\"ເບິ່ງສິ່ງທີ່ລະບົບກວດເຫັນ\" ສະແດງການເຊື່ອມຕໍ່ຂອງໂປຣເຊສອື່ນທີ່ລົມກັບເຊີບເວີດ້ວຍ ເພື່ອຫາສາເຫດໄດ້ຄົບ"
-    ],
-    "my": [
-     "ဂိမ်းချိတ်ဆက်မှု စစ်ခြင်းသည် Roblox ၏ process အားလုံး (ဥပမာ :isolate) ကို စစ်သည်၊ အဓိက process တစ်ခုတည်း မဟုတ်ပါ",
-     "\"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် server နှင့် ဆက်သွယ်နေသော အခြား process များကိုလည်း ပြ၍ အကြောင်းရင်း ရှာနိုင်သည်"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-float-bottom",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "หน้าต่างลอยลากลงครึ่งล่างของจอได้แล้ว (เดิมแอปอ่านขนาดจอผิดเป็นแนวนอน เลยติดอยู่ครึ่งบน)",
-     "ตรวจว่าอยู่ในเกมมีตัวช่วยที่สอง: ถ้าไม่เห็นการเชื่อมต่อเซิร์ฟเวอร์เกม แต่แอปยังรับข้อมูลต่อเนื่องแบบที่มีแค่ตอนอยู่ในเกม จะนับว่าอยู่ในเกม ไม่รีจอยน์ทิ้ง",
-     "\"ดูสิ่งที่ระบบตรวจเจอ\" บอกปริมาณข้อมูลเข้าออกของแต่ละบัญชีด้วย"
-    ],
-    "en": [
-     "Floating windows can be dragged into the bottom half of the screen (the app read the screen size as sideways, which kept them in the top half)",
-     "A second opinion for in game: if no game-server socket is visible but the app keeps receiving data the way only a running game does, it counts as in game instead of being rejoined",
-     "\"See what the checks see\" also shows each account's data in and out"
-    ],
-    "zh": [
-     "悬浮窗现在可以拖到屏幕下半部分（之前应用把屏幕尺寸读成横向，只能停在上半部分）",
-     "游戏内检测增加第二依据：看不到游戏服务器连接、但应用持续接收只有在游戏中才会有的数据时，视为在游戏中，不会被重连",
-     "“查看检测到的内容”也会显示每个账号的数据收发量"
-    ],
-    "id": [
-     "Jendela mengambang kini bisa diseret ke setengah bawah layar (sebelumnya ukuran layar terbaca miring sehingga tertahan di setengah atas)",
-     "Pendapat kedua untuk status dalam game: jika koneksi server game tidak terlihat tetapi aplikasi terus menerima data seperti saat bermain, dihitung dalam game dan tidak di-rejoin",
-     "\"Lihat yang terlihat oleh pengecekan\" juga menampilkan data masuk dan keluar tiap akun"
-    ],
-    "vi": [
-     "Cửa sổ nổi kéo xuống nửa dưới màn hình được rồi (trước đây kích thước màn hình bị đọc thành nằm ngang nên kẹt ở nửa trên)",
-     "Thêm ý kiến thứ hai cho trạng thái trong game: nếu không thấy kết nối máy chủ game nhưng ứng dụng vẫn nhận dữ liệu liên tục như khi đang chơi, sẽ tính là trong game thay vì vào lại",
-     "\"Xem những gì hệ thống thấy\" còn hiện lượng dữ liệu vào ra của từng tài khoản"
-    ],
-    "lo": [
-     "ໜ້າຕ່າງລອຍລາກລົງເຄິ່ງລຸ່ມຂອງຈໍໄດ້ແລ້ວ (ເດີມແອັບອ່ານຂະໜາດຈໍຜິດເປັນແນວນອນ ເລີຍຕິດຢູ່ເຄິ່ງເທິງ)",
-     "ກວດວ່າຢູ່ໃນເກມມີໂຕຊ່ວຍທີສອງ: ຖ້າບໍ່ເຫັນການເຊື່ອມຕໍ່ເຊີບເວີເກມ ແຕ່ແອັບຍັງຮັບຂໍ້ມູນຕໍ່ເນື່ອງແບບທີ່ມີແຕ່ຕອນຢູ່ໃນເກມ ຈະນັບວ່າຢູ່ໃນເກມ ບໍ່ຣີຈອຍຖິ້ມ",
-     "\"ເບິ່ງສິ່ງທີ່ລະບົບກວດເຫັນ\" ບອກປະລິມານຂໍ້ມູນເຂົ້າອອກຂອງແຕ່ລະບັນຊີດ້ວຍ"
-    ],
-    "my": [
-     "floating window ကို မျက်နှာပြင် အောက်တစ်ဝက်သို့ ဆွဲချနိုင်ပြီ (အရင်က မျက်နှာပြင်အရွယ်ကို အလျားလိုက်ဟု မှားဖတ်ခဲ့သဖြင့် အပေါ်တစ်ဝက်တွင်သာ ရှိနေခဲ့သည်)",
-     "ဂိမ်းထဲရှိမရှိ စစ်ရာတွင် ဒုတိယအထောက်အထား: game server ချိတ်ဆက်မှု မမြင်ရသော်လည်း ဂိမ်းကစားနေမှသာရှိသော ဒေတာကို ဆက်တိုက်လက်ခံနေလျှင် ဂိမ်းထဲရှိသည်ဟု ယူဆပြီး rejoin မလုပ်ပါ",
-     "\"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် အကောင့်တစ်ခုချင်း ဒေတာ အဝင်အထွက်ကိုလည်း ပြသည်"
     ]
    }
   }
