@@ -1,12 +1,39 @@
 {
  "schema": 1,
- "versionCode": 79,
- "versionName": "1.0.79",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-79/BONKTOOLS.apk",
- "sha256": "df1215579f74a0652b8e062ce997201ce577c3d6a67c1f138df7178c05230c34",
- "size": 25488252,
- "published": "2026-12-19T18:17:21Z",
+ "versionCode": 80,
+ "versionName": "1.0.80",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-80/BONKTOOLS.apk",
+ "sha256": "8c933238abe3a99ac7314dc782dbcb10d65b2a46135c4714f38f38d8b4a3c798",
+ "size": 25489000,
+ "published": "2026-12-19T18:31:15Z",
  "changelog": [
+  {
+   "id": "2026-12-20-force-resizable",
+   "date": "2026-12-20",
+   "notes": {
+    "th": [
+     "แก้ Android 10–12 ขึ้น \"App does not support launch on secondary displays.\" แล้ว Roblox ไม่เปิดในเครื่องเสมือน: โฮสต์จะเปิดตัวเลือกนักพัฒนา \"บังคับให้กิจกรรมปรับขนาดได้\" ให้เอง (บางเครื่องต้องรีบูตหนึ่งครั้งถึงจะมีผล)"
+    ],
+    "en": [
+     "Fixed Android 10–12 showing \"App does not support launch on secondary displays.\" and Roblox not opening in machines: the host turns on the developer option \"Force activities to be resizable\" itself (some phones need one reboot for it to apply)"
+    ],
+    "zh": [
+     "修复 Android 10–12 提示“App does not support launch on secondary displays.”且 Roblox 无法在虚拟机中打开：主机会自动开启开发者选项“强制允许调整活动大小”（部分手机需重启一次才生效）"
+    ],
+    "id": [
+     "Memperbaiki Android 10–12 yang menampilkan \"App does not support launch on secondary displays.\" dan Roblox tidak terbuka di mesin: host menyalakan opsi pengembang \"Paksa aktivitas agar dapat diubah ukurannya\" sendiri (beberapa ponsel perlu reboot sekali)"
+    ],
+    "vi": [
+     "Sửa Android 10–12 báo \"App does not support launch on secondary displays.\" và Roblox không mở trong máy ảo: máy chủ tự bật tùy chọn nhà phát triển \"Buộc các hoạt động có thể thay đổi kích thước\" (một số máy cần khởi động lại một lần)"
+    ],
+    "lo": [
+     "ແກ້ Android 10–12 ຂຶ້ນ \"App does not support launch on secondary displays.\": ໂຮສຈະເປີດຕົວເລືອກນັກພັດທະນາ \"ບັງຄັບໃຫ້ກິດຈະກຳປັບຂະໜາດໄດ້\" ໃຫ້ເອງ (ບາງເຄື່ອງຕ້ອງຣີບູດໜຶ່ງຄັ້ງ)"
+    ],
+    "my": [
+     "Android 10–12 တွင် \"App does not support launch on secondary displays.\" ပေါ်ခြင်းကို ပြင်ပြီး: host က developer option \"Force activities to be resizable\" ကို ကိုယ်တိုင်ဖွင့်ပေးသည် (အချို့ဖုန်းတွင် တစ်ကြိမ် reboot လိုသည်)"
+    ]
+   }
+  },
   {
    "id": "2026-12-20-host-cloud-root",
    "date": "2026-12-20",
@@ -338,40 +365,6 @@
     ],
     "my": [
      "app တစ်ခုချင်း၏ ဒေတာပမာဏကို မှန်ကန်စွာ ဖတ်နိုင်ပြီ (ယခင်ဗားရှင်းက ကိန်းဂဏန်းအစား အခြေအနေစာကြောင်းကို ဖတ်ခဲ့သည်)၊ server မပြသော Roblox အကောင့်များ \"ဂိမ်းထဲ\" ဟု မှန်ကန်စွာ ပြမည်"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-hidden-socket",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "แก้บัญชีที่อยู่ในเกมแต่ขึ้น \"เปิดอยู่\" แล้วโดนรีจอยน์ทิ้ง: Roblox บางตัวเล่นเกมผ่านช่องทางที่ไม่บอกที่อยู่เซิร์ฟเวอร์ ตอนนี้ดูจากปริมาณข้อมูลที่แอปรับแทน",
-     "ถ้ามือถืออ่านปริมาณข้อมูลไม่ได้ จะไม่รีจอยน์บัญชีพวกนั้นเพราะ \"ไม่เห็นการเชื่อมต่อ\" อีก ยังจับได้ตอนขึ้นหน้าต่างหลุดหรือแอปปิด"
-    ],
-    "en": [
-     "Fixed accounts in game showing \"Open\" and being rejoined: some Roblox versions play through a channel that doesn't name the server, so the app's received data is used instead",
-     "If the phone doesn't show those numbers, such accounts are no longer rejoined for \"no connection seen\"; the error prompt and app closing still catch drops"
-    ],
-    "zh": [
-     "修复在游戏中却显示“已打开”并被重连的问题：部分 Roblox 版本通过不显示服务器地址的通道游戏，现改为根据应用接收的数据量判断",
-     "如果手机无法读取数据量，这类账号不再因“看不到连接”而被重连；断线窗口和应用关闭仍可检测"
-    ],
-    "id": [
-     "Memperbaiki akun di dalam game yang tampil \"Terbuka\" lalu di-rejoin: beberapa versi Roblox bermain lewat jalur yang tidak menyebut alamat server, kini dilihat dari data yang diterima aplikasi",
-     "Jika ponsel tidak menampilkan angka itu, akun tersebut tidak lagi di-rejoin karena \"koneksi tidak terlihat\"; jendela error dan aplikasi tertutup tetap terdeteksi"
-    ],
-    "vi": [
-     "Sửa tài khoản đang trong game nhưng hiện \"Đang mở\" rồi bị vào lại: một số bản Roblox chơi qua kênh không cho biết địa chỉ máy chủ, nay dựa vào lượng dữ liệu ứng dụng nhận",
-     "Nếu máy không cho đọc lượng dữ liệu, các tài khoản đó không còn bị vào lại vì \"không thấy kết nối\"; cửa sổ mất kết nối và ứng dụng bị đóng vẫn được phát hiện"
-    ],
-    "lo": [
-     "ແກ້ບັນຊີທີ່ຢູ່ໃນເກມແຕ່ຂຶ້ນ \"ເປີດຢູ່\" ແລ້ວໂດນຣີຈອຍຖິ້ມ: Roblox ບາງໂຕຫຼິ້ນເກມຜ່ານຊ່ອງທາງທີ່ບໍ່ບອກທີ່ຢູ່ເຊີບເວີ ຕອນນີ້ເບິ່ງຈາກປະລິມານຂໍ້ມູນທີ່ແອັບຮັບແທນ",
-     "ຖ້າມືຖືອ່ານປະລິມານຂໍ້ມູນບໍ່ໄດ້ ຈະບໍ່ຣີຈອຍບັນຊີເຫຼົ່ານັ້ນເພາະ \"ບໍ່ເຫັນການເຊື່ອມຕໍ່\" ອີກ ຍັງຈັບໄດ້ຕອນຂຶ້ນໜ້າຕ່າງຫຼຸດ ຫຼື ແອັບປິດ"
-    ],
-    "my": [
-     "ဂိမ်းထဲရှိနေသော်လည်း \"ဖွင့်ထားသည်\" ဟုပြပြီး rejoin ခံရသော အကောင့်များကို ပြင်သည်: Roblox အချို့သည် server လိပ်စာ မပြသော လမ်းကြောင်းဖြင့် ကစားသဖြင့် app လက်ခံသော ဒေတာပမာဏကို ကြည့်သည်",
-     "ဖုန်းက ထိုကိန်းဂဏန်းကို မပြလျှင် \"ချိတ်ဆက်မှု မမြင်ရ\" ဟူ၍ ထိုအကောင့်များကို rejoin မလုပ်တော့ပါ၊ disconnect window နှင့် app ပိတ်ခြင်းကို ဆက်ဖမ်းနိုင်သည်"
     ]
    }
   }
