@@ -1,12 +1,96 @@
 {
  "schema": 1,
- "versionCode": 81,
- "versionName": "1.0.81",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-81/BONKTOOLS.apk",
- "sha256": "21492e2d1b151210a622ae01d31544b77d773242a4e08a914b3f824ed506ea8b",
- "size": 25544188,
- "published": "2026-12-23T01:40:37Z",
+ "versionCode": 82,
+ "versionName": "1.0.82",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-82/BONKTOOLS.apk",
+ "sha256": "b81150fda5a85e35956f906e228367dc7120cfc1aaa0668a3f68ce0a9df0074d",
+ "size": 25562332,
+ "published": "2026-12-23T04:55:44Z",
  "changelog": [
+  {
+   "id": "2026-12-23-clear-of-bars",
+   "date": "2026-12-23",
+   "notes": {
+    "th": [
+     "หน้าตาใหม่ พอดีทั้งจอเล็กและแนวนอน",
+     "แก้บัค Rejoin และเครื่องเสมือนหลายจุด"
+    ],
+    "en": [
+     "New look that fits small screens and landscape",
+     "Many fixes for Rejoin and virtual machines"
+    ],
+    "zh": [
+     "全新界面，适配小屏和横屏",
+     "修复 Rejoin 和虚拟机的多个问题"
+    ],
+    "id": [
+     "Tampilan baru, pas di layar kecil dan lanskap",
+     "Banyak perbaikan Rejoin dan mesin virtual"
+    ],
+    "vi": [
+     "Giao diện mới, vừa màn hình nhỏ và ngang",
+     "Sửa nhiều lỗi Rejoin và máy ảo"
+    ],
+    "lo": [
+     "ໜ້າຕາໃໝ່ ພໍດີທັງຈໍນ້ອຍ ແລະ ແນວນອນ",
+     "ແກ້ບັນຫາ Rejoin ແລະ ເຄື່ອງສະເໝືອນຫຼາຍຈຸດ"
+    ],
+    "my": [
+     "အပြင်အဆင်အသစ်၊ စခရင်သေးနှင့် အလျားလိုက် အံကျ",
+     "Rejoin နှင့် virtual စက် ပြဿနာများစွာ ပြင်ပြီး"
+    ]
+   }
+  }
+ ],
+ "full": [
+  {
+   "id": "2026-12-23-clear-of-bars",
+   "date": "2026-12-23",
+   "notes": {
+    "th": [
+     "แนวนอน: เนื้อหาและแถบเมนูไม่โดนปุ่มนำทางหรือรูกล้องบัง และหน้าหลักสองฝั่งกว้างขึ้น",
+     "Android 15 ขึ้นไป: หน้าต่างที่ข้อความยาวไม่ล้นลงใต้แถบนำทางจนกดปุ่มไม่ได้",
+     "ท้ายหน้าไม่โดนแถบนำทาง 3 ปุ่มบัง และเลื่อนรายการแล้วข้อความไม่วิ่งทับนาฬิกากับแบตเตอรี่",
+     "แท็บเล็ต: ปุ่มเริ่มและหยุดทำงานไม่ถูกแถบนำทางทับ"
+    ],
+    "en": [
+     "On its side: pages and the menu are clear of the navigation buttons and the camera hole, and the home tab's two columns are wider",
+     "Android 15 and up: windows with a lot of text no longer reach under the navigation bar, where their buttons couldn't be tapped",
+     "The end of every page stays above a three-button navigation bar, and lists no longer scroll through the clock and battery",
+     "Tablets: the start and stop button is no longer covered by the navigation bar"
+    ],
+    "zh": [
+     "横屏：页面和菜单不再被导航按键或摄像头开孔遮挡，首页双栏更宽",
+     "Android 15 及以上：文字较多的弹窗不再延伸到导航栏下方而导致按钮无法点按",
+     "页面底部不再被三键导航栏遮挡，列表滚动时也不再与时钟和电量重叠",
+     "平板：开始和停止按钮不再被导航栏遮挡"
+    ],
+    "id": [
+     "Lanskap: halaman dan menu tidak lagi tertutup tombol navigasi atau lubang kamera, dan dua kolom di beranda lebih lebar",
+     "Android 15 ke atas: jendela dengan teks panjang tidak lagi masuk ke bawah bilah navigasi sehingga tombolnya tidak bisa diketuk",
+     "Bagian bawah halaman tidak lagi tertutup navigasi tiga tombol, dan daftar tidak lagi bertumpuk dengan jam dan baterai saat digulir",
+     "Tablet: tombol mulai dan berhenti tidak lagi tertutup bilah navigasi"
+    ],
+    "vi": [
+     "Màn hình ngang: trang và menu không còn bị nút điều hướng hay lỗ camera che, và hai cột ở trang chính rộng hơn",
+     "Android 15 trở lên: cửa sổ nhiều chữ không còn chui xuống dưới thanh điều hướng khiến không bấm được nút",
+     "Cuối trang không còn bị thanh điều hướng 3 nút che, và danh sách khi cuộn không còn đè lên đồng hồ và pin",
+     "Máy tính bảng: nút bắt đầu và dừng không còn bị thanh điều hướng che"
+    ],
+    "lo": [
+     "ແນວນອນ: ເນື້ອໃນ ແລະ ແຖບເມນູບໍ່ຖືກປຸ່ມນຳທາງ ຫຼືຮູກ້ອງບັງ ແລະ ໜ້າຫຼັກສອງຝັ່ງກວ້າງຂຶ້ນ",
+     "Android 15 ຂຶ້ນໄປ: ໜ້າຕ່າງທີ່ຂໍ້ຄວາມຍາວບໍ່ລົ້ນລົງໃຕ້ແຖບນຳທາງຈົນກົດປຸ່ມບໍ່ໄດ້",
+     "ທ້າຍໜ້າບໍ່ຖືກແຖບນຳທາງ 3 ປຸ່ມບັງ ແລະ ເລື່ອນລາຍການແລ້ວຂໍ້ຄວາມບໍ່ທັບໂມງກັບແບັດເຕີຣີ",
+     "ແທັບເລັດ: ປຸ່ມເລີ່ມ ແລະ ຢຸດເຮັດວຽກບໍ່ຖືກແຖບນຳທາງບັງ"
+    ],
+    "my": [
+     "အလျားလိုက်: စာမျက်နှာနှင့် menu ကို navigation ခလုတ်များ သို့မဟုတ် ကင်မရာအပေါက်က မဖုံးတော့ပါ၊ ပင်မစာမျက်နှာ ကော်လံနှစ်ခု ပိုကျယ်လာသည်",
+     "Android 15 နှင့်အထက်: စာများသော window များ navigation bar အောက်သို့ မရောက်တော့သဖြင့် ခလုတ်များကို နှိပ်နိုင်ပြီ",
+     "စာမျက်နှာအဆုံးကို ခလုတ် 3 ခုပါ navigation bar က မဖုံးတော့ပါ၊ စာရင်း ရွှေ့ချိန် နာရီနှင့် ဘက်ထရီပေါ် မထပ်တော့ပါ",
+     "Tablet: စတင်ရန်နှင့် ရပ်ရန် ခလုတ်ကို navigation bar က မဖုံးတော့ပါ"
+    ]
+   }
+  },
   {
    "id": "2026-12-23-new-layout",
    "date": "2026-12-23",
@@ -387,47 +471,6 @@
     "my": [
      "server မပြသော Roblox အကောင့်များ \"ဂိမ်းထဲ\" ဟု ပြနိုင်ပြီ: ဂိမ်း session ကဲ့သို့ ဒေတာကို ဆက်တိုက် လက်ခံ၊ ပို့နေရမည် (ဂိမ်းထဲ တိုင်းတာချက် အဝင် 12-13 KB/s အထွက် 8-9 KB/s၊ ဂိမ်းပြင်ပ 0)၊ နှစ်ဘက်စလုံး၊ နှစ်ကြိမ်ဆက်တိုက်နှင့် ကိုယ့်စက်၏ မျက်နှာပြင်ပေါ်တွင် ရှိရမည်",
      "\"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် စောင့်ကြည့်သူ၏ ကိုယ်ပိုင်ဆုံးဖြတ်ချက်နှင့် Roblox thread အမည်အားလုံးကို ပြသည်"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-on-screen",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "เครื่องเสมือนที่ Roblox ไม่ได้อยู่บนจอ (เช่นหลัง Bootstrap เริ่มใหม่ จอกลับไปหน้าโฮม) จะถูกเปิดกลับเข้าเกมบนจอของมันเอง เดิมระบบเห็นว่าแอปยังรันอยู่เลยไม่ทำอะไร",
-     "เลิกใช้ปริมาณข้อมูลตัดสินว่าอยู่ในเกม เพราะวัดจริงแล้วเพี้ยน ทำให้บัญชีที่ไม่ได้อยู่ในเกมขึ้นว่า \"ในเกม\"",
-     "\"ดูสิ่งที่ระบบตรวจเจอ\" บอกว่าแต่ละเครื่องมี Roblox อยู่บนจอไหม และส่วนต่างๆ ของ Roblox ที่ทำงานอยู่"
-    ],
-    "en": [
-     "Machines whose screen no longer shows Roblox (for example after Bootstrap restarts and the screen goes back home) get Roblox reopened on their own screen; before, the app was still running so nothing happened",
-     "Data volume is no longer used to decide \"in game\": measured on a real phone it was wrong and showed accounts that weren't in a game as \"In game\"",
-     "\"See what the checks see\" tells whether each machine shows Roblox and which parts of Roblox are running"
-    ],
-    "zh": [
-     "屏幕上已不显示 Roblox 的虚拟机（例如 Bootstrap 重启后屏幕回到桌面）会在它自己的屏幕上重新打开 Roblox；以前因为应用仍在运行而不做处理",
-     "不再用数据量判断是否在游戏中：在真机上实测不准确，会把不在游戏中的账号显示为“游戏中”",
-     "“查看检测到的内容”会显示每台机器屏幕上是否有 Roblox，以及 Roblox 正在运行的部分"
-    ],
-    "id": [
-     "Mesin yang layarnya tidak lagi menampilkan Roblox (misalnya setelah Bootstrap dimulai ulang dan layar kembali ke beranda) akan membuka Roblox lagi di layarnya sendiri; sebelumnya tidak ada tindakan karena aplikasinya masih berjalan",
-     "Jumlah data tidak lagi dipakai untuk menentukan \"dalam game\": diukur di ponsel nyata hasilnya salah dan akun yang tidak di game tampil \"Dalam game\"",
-     "\"Lihat yang terlihat oleh pengecekan\" menunjukkan apakah tiap mesin menampilkan Roblox dan bagian Roblox mana yang berjalan"
-    ],
-    "vi": [
-     "Máy ảo không còn hiện Roblox trên màn hình (ví dụ sau khi Bootstrap khởi động lại và màn hình về trang chủ) sẽ được mở lại Roblox trên màn hình của chính nó; trước đây ứng dụng vẫn chạy nên không làm gì",
-     "Không dùng lượng dữ liệu để xác định \"trong game\" nữa: đo trên máy thật bị sai, khiến tài khoản không ở trong game hiện \"Trong game\"",
-     "\"Xem những gì hệ thống thấy\" cho biết từng máy có hiện Roblox không và những phần nào của Roblox đang chạy"
-    ],
-    "lo": [
-     "ເຄື່ອງສະເໝືອນທີ່ Roblox ບໍ່ໄດ້ຢູ່ເທິງຈໍ (ເຊັ່ນຫຼັງ Bootstrap ເລີ່ມໃໝ່ ຈໍກັບໄປໜ້າໂຮມ) ຈະຖືກເປີດກັບເຂົ້າເກມເທິງຈໍຂອງມັນເອງ ເດີມລະບົບເຫັນວ່າແອັບຍັງແລ່ນຢູ່ເລີຍບໍ່ເຮັດຫຍັງ",
-     "ເລີກໃຊ້ປະລິມານຂໍ້ມູນຕັດສິນວ່າຢູ່ໃນເກມ ເພາະວັດແທ້ແລ້ວເພີ້ຍນ ເຮັດໃຫ້ບັນຊີທີ່ບໍ່ໄດ້ຢູ່ໃນເກມຂຶ້ນວ່າ \"ໃນເກມ\"",
-     "\"ເບິ່ງສິ່ງທີ່ລະບົບກວດເຫັນ\" ບອກວ່າແຕ່ລະເຄື່ອງມີ Roblox ຢູ່ເທິງຈໍບໍ່ ແລະ ສ່ວນຕ່າງໆຂອງ Roblox ທີ່ເຮັດວຽກຢູ່"
-    ],
-    "my": [
-     "မျက်နှာပြင်ပေါ်တွင် Roblox မရှိတော့သော virtual machine များ (ဥပမာ Bootstrap ပြန်စပြီး home သို့ ပြန်သွားလျှင်) ကို ကိုယ့်မျက်နှာပြင်ပေါ်တွင် Roblox ပြန်ဖွင့်ပေးမည်၊ ယခင်က app run နေဆဲဖြစ်၍ ဘာမှမလုပ်ခဲ့ပါ",
-     "ဂိမ်းထဲရှိမရှိကို ဒေတာပမာဏဖြင့် မဆုံးဖြတ်တော့ပါ: ဖုန်းအမှန်တွင် တိုင်းကြည့်ရာ မမှန်ဘဲ ဂိမ်းထဲမရှိသော အကောင့်ကို \"ဂိမ်းထဲ\" ဟု ပြခဲ့သည်",
-     "\"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် စက်တစ်ခုချင်း မျက်နှာပြင်ပေါ်တွင် Roblox ရှိမရှိနှင့် Roblox ၏ မည်သည့်အပိုင်းများ အလုပ်လုပ်နေသည်ကို ပြသည်"
     ]
    }
   }
