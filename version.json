@@ -1,12 +1,102 @@
 {
  "schema": 1,
- "versionCode": 80,
- "versionName": "1.0.80",
- "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-80/BONKTOOLS.apk",
- "sha256": "8c933238abe3a99ac7314dc782dbcb10d65b2a46135c4714f38f38d8b4a3c798",
- "size": 25489000,
- "published": "2026-12-19T18:31:15Z",
+ "versionCode": 81,
+ "versionName": "1.0.81",
+ "url": "https://github.com/Toonza555/bonktools-update/releases/download/build-81/BONKTOOLS.apk",
+ "sha256": "21492e2d1b151210a622ae01d31544b77d773242a4e08a914b3f824ed506ea8b",
+ "size": 25544188,
+ "published": "2026-12-23T01:40:37Z",
  "changelog": [
+  {
+   "id": "2026-12-23-new-layout",
+   "date": "2026-12-23",
+   "notes": {
+    "th": [
+     "จัดหน้าใหม่ทั้งแอป: หัวข้อเล็กลง บัญชีและเครื่องขึ้นมาให้เห็นทันทีที่เปิด สถานะมาก่อนรายละเอียด และทุกหน้าใช้ระยะกับปุ่มแบบเดียวกัน",
+     "จอเล็กใช้ได้เต็มหน้า: ปุ่มในหน้าต่างไม่หลุดจอ ข้อความไม่ล้นหรือถูกตัด คีย์บอร์ดไม่บังช่องกรอก รองรับแนวนอน แท็บเล็ต และตัวอักษรขนาดใหญ่",
+     "เครื่องเสมือนเปิดไม่ขึ้นจะบอกสาเหตุ พร้อมปุ่มลองใหม่ ดู log หรือให้สิทธิ์ แทนที่จะขึ้น \"กำลังบูต\" ค้างไว้",
+     "แก้ระบบเฝ้าหยุดเองเพราะคำสั่งค้าง และแก้การปิดเปิดทุกเกมพร้อมกันตอนอ่านรายชื่อโปรเซสไม่ได้",
+     "ไม่พากลับเข้าเกมซ้ำโดยไม่จำเป็น: เน็ตสะดุดสั้น ๆ, heartbeat เก่าค้าง, เพิ่งเข้าเกมใหม่ หรือดูแลหลายบัญชีพร้อมกัน",
+     "แก้สถานะและภาพตัวอย่างไม่อัปเดตเมื่อเปิดหลายเครื่อง และเหตุการณ์ตอนปิดแอปหายไปจากประวัติ",
+     "ดูจอ: จอที่ภาพนิ่งไม่หลุดเชื่อมต่อทุกไม่กี่วินาที เครื่องที่ตัวเข้ารหัสวิดีโอมีปัญหาจะสลับไปใช้อีกตัวเอง และพิมพ์ภาษาไทยกับอีโมจิเข้าเครื่องได้",
+     "เสียงของ Roblox กลับมาเองหลังโฮสต์ถูกระบบปิด และโฮสต์ปิดตัวเองเมื่อลบเครื่องสุดท้าย",
+     "แก้แอปเด้งเมื่อระบบเปิดแอปกลับมาเบื้องหลัง (Android 12 ขึ้นไป) และเมื่อวางเลขยาว ๆ ในช่องลิงก์ ตอนนี้วางข้อความแชร์ที่มีลิงก์ปนอยู่ได้เลย",
+     "กลับมาหน้าเดิมแล้วอยู่ตำแหน่งเดิม ข้อความที่พิมพ์ค้างไว้ไม่หาย และแก้คำแปลที่ผิดหรือถูกตัดในทุกภาษา"
+    ],
+    "en": [
+     "New layout across the app: smaller headers, accounts and machines in view as soon as it opens, status before details, and the same spacing and buttons on every page",
+     "Small phones get complete pages: dialog buttons stay on screen, text no longer overflows or gets cut, and the keyboard no longer covers the field you type in. Landscape, tablets and large text work too",
+     "When machines can't start, the Cloud tab says why, with buttons to try again, view the log or grant access, instead of staying on \"Booting\"",
+     "Fixed the watchdog stopping for good when one command got stuck, and every game being restarted when the process list couldn't be read",
+     "Fewer needless rejoins: after short network blips, an old heartbeat file, a game that has only just opened, or while looking after many accounts",
+     "Fixed status and previews not updating with several machines open, and events from while the app was closed missing from the history",
+     "Viewing: a still screen no longer reconnects every few seconds, a phone whose video encoder fails switches to another one, and any language and emoji can be typed into machines",
+     "Roblox gets its sound back after the system kills the host, and the host shuts down once the last machine is deleted",
+     "Fixed crashes when Android restarts the app in the background (Android 12 and up) and when a very long number is pasted as a link. You can now paste a whole share message with the link in it",
+     "Pages keep their place and what you were typing when you come back, and wrong or cut-off translations are fixed in every language"
+    ],
+    "zh": [
+     "全应用重新排版：标题更小，打开即可看到账号和虚拟机，先显示状态再显示详情，每个页面的间距和按钮保持一致",
+     "小屏手机可完整使用：弹窗按钮不再跑出屏幕，文字不再溢出或被截断，键盘不再遮挡输入框，并支持横屏、平板和大字体",
+     "虚拟机无法启动时，“云”标签页会说明原因，并提供重试、查看日志或授予权限按钮，不再一直显示“正在启动”",
+     "修复某个命令卡住后守护停止工作，以及无法读取进程列表时重启所有游戏的问题",
+     "减少不必要的重连：网络短暂波动、旧的 heartbeat 文件、刚进入游戏时，以及同时看护多个账号时",
+     "修复同时运行多台虚拟机时状态和预览不更新，以及应用关闭期间的事件未出现在历史记录中",
+     "查看画面：静止画面不再每隔几秒重新连接；视频编码器出错的手机会自动换用另一个；可向虚拟机输入中文等各种语言和表情符号",
+     "系统结束主机后 Roblox 会自动恢复声音；删除最后一台虚拟机后主机会自动关闭",
+     "修复系统在后台重启应用时（Android 12 及以上）以及把很长的数字粘贴为链接时的闪退；现在可直接粘贴包含链接的分享文字",
+     "返回页面时保持原来的位置和正在输入的内容，并修正各语言中错误或被截断的翻译"
+    ],
+    "id": [
+     "Tata letak baru di seluruh aplikasi: judul lebih kecil, akun dan mesin langsung terlihat saat dibuka, status sebelum detail, serta jarak dan tombol yang sama di setiap halaman",
+     "HP layar kecil kini lengkap: tombol dialog tidak keluar layar, teks tidak meluber atau terpotong, keyboard tidak menutupi kolom isian. Lanskap, tablet, dan teks besar juga didukung",
+     "Jika mesin gagal dimulai, tab Cloud menjelaskan sebabnya dengan tombol Coba lagi, Lihat log, atau Beri akses, bukan terus menampilkan \"Menyalakan\"",
+     "Memperbaiki penjaga yang berhenti total saat satu perintah macet, dan semua game dimulai ulang ketika daftar proses tidak terbaca",
+     "Rejoin yang tidak perlu berkurang: jaringan terputus sebentar, file heartbeat lama, game yang baru dibuka, atau saat menjaga banyak akun",
+     "Memperbaiki status dan pratinjau yang tidak diperbarui saat beberapa mesin berjalan, dan peristiwa saat aplikasi tertutup yang hilang dari riwayat",
+     "Tampilan layar: layar diam tidak lagi tersambung ulang tiap beberapa detik, HP dengan encoder video bermasalah beralih ke encoder lain, dan semua bahasa serta emoji bisa diketik ke mesin",
+     "Suara Roblox kembali setelah host dimatikan sistem, dan host mati sendiri setelah mesin terakhir dihapus",
+     "Memperbaiki crash saat Android memulai ulang aplikasi di latar belakang (Android 12 ke atas) dan saat angka yang sangat panjang ditempel sebagai link. Kini bisa menempel seluruh pesan yang berisi link",
+     "Saat kembali, halaman tetap di posisi semula beserta teks yang sedang diketik, dan terjemahan yang salah atau terpotong diperbaiki di semua bahasa"
+    ],
+    "vi": [
+     "Bố cục mới toàn ứng dụng: tiêu đề nhỏ hơn, tài khoản và máy hiện ngay khi mở, trạng thái trước chi tiết sau, khoảng cách và nút bấm thống nhất ở mọi trang",
+     "Máy màn hình nhỏ dùng được trọn vẹn: nút trong hộp thoại không ra khỏi màn hình, chữ không tràn hay bị cắt, bàn phím không che ô nhập. Hỗ trợ cả màn hình ngang, máy tính bảng và chữ lớn",
+     "Khi máy ảo không mở được, tab Đám mây nói rõ lý do kèm nút Thử lại, Xem log hoặc Cấp quyền, thay vì cứ hiện \"Đang khởi động\"",
+     "Sửa lỗi bộ giám sát dừng hẳn khi một lệnh bị treo, và lỗi mở lại mọi game khi không đọc được danh sách tiến trình",
+     "Bớt vào lại không cần thiết: mạng chập chờn ngắn, tệp heartbeat cũ, game vừa mở, hoặc khi trông nhiều tài khoản cùng lúc",
+     "Sửa trạng thái và ảnh xem trước không cập nhật khi chạy nhiều máy, và sự kiện lúc đóng ứng dụng bị thiếu trong lịch sử",
+     "Xem màn hình: màn hình đứng yên không còn kết nối lại sau vài giây, máy có bộ mã hóa video lỗi tự chuyển sang bộ khác, và gõ được tiếng Việt có dấu cùng emoji vào máy ảo",
+     "Roblox có tiếng trở lại sau khi hệ thống tắt host, và host tự tắt khi xóa máy cuối cùng",
+     "Sửa lỗi văng ứng dụng khi Android khởi động lại ứng dụng trong nền (Android 12 trở lên) và khi dán một số rất dài làm link. Giờ có thể dán cả tin nhắn chia sẻ có chứa link",
+     "Quay lại trang cũ vẫn giữ vị trí và nội dung đang nhập, và sửa các bản dịch sai hoặc bị cắt ở mọi ngôn ngữ"
+    ],
+    "lo": [
+     "ຈັດໜ້າໃໝ່ທັງແອັບ: ຫົວຂໍ້ນ້ອຍລົງ ບັນຊີ ແລະ ເຄື່ອງຂຶ້ນໃຫ້ເຫັນທັນທີທີ່ເປີດ ສະຖານະມາກ່ອນລາຍລະອຽດ ແລະ ທຸກໜ້າໃຊ້ໄລຍະຫ່າງກັບປຸ່ມແບບດຽວກັນ",
+     "ຈໍນ້ອຍໃຊ້ໄດ້ເຕັມໜ້າ: ປຸ່ມໃນໜ້າຕ່າງບໍ່ຫຼຸດຈໍ ຂໍ້ຄວາມບໍ່ລົ້ນ ຫຼືຖືກຕັດ ແປ້ນພິມບໍ່ບັງຊ່ອງພິມ ຮອງຮັບແນວນອນ ແທັບເລັດ ແລະ ຕົວອັກສອນໃຫຍ່",
+     "ເຄື່ອງສະເໝືອນເປີດບໍ່ຂຶ້ນຈະບອກສາເຫດ ພ້ອມປຸ່ມລອງໃໝ່ ເບິ່ງ log ຫຼືໃຫ້ສິດ ແທນທີ່ຈະຂຶ້ນ \"ກຳລັງບູດ\" ຄ້າງໄວ້",
+     "ແກ້ລະບົບເຝົ້າຢຸດເອງຍ້ອນຄຳສັ່ງຄ້າງ ແລະ ແກ້ການປິດເປີດທຸກເກມພ້ອມກັນຕອນອ່ານລາຍຊື່ໂປຣເຊສບໍ່ໄດ້",
+     "ບໍ່ພາກັບເຂົ້າເກມຊ້ຳໂດຍບໍ່ຈຳເປັນ: ເນັດສະດຸດສັ້ນໆ, heartbeat ເກົ່າຄ້າງ, ຫາກໍເຂົ້າເກມໃໝ່ ຫຼື ດູແລຫຼາຍບັນຊີພ້ອມກັນ",
+     "ແກ້ສະຖານະ ແລະ ພາບຕົວຢ່າງບໍ່ອັບເດດເມື່ອເປີດຫຼາຍເຄື່ອງ ແລະ ເຫດການຕອນປິດແອັບຫາຍໄປຈາກປະຫວັດ",
+     "ເບິ່ງຈໍ: ຈໍທີ່ພາບນິ້ງບໍ່ຫຼຸດເຊື່ອມຕໍ່ທຸກສອງສາມວິນາທີ ເຄື່ອງທີ່ຕົວເຂົ້າລະຫັດວິດີໂອມີບັນຫາຈະສະຫຼັບໄປໃຊ້ອີກຕົວເອງ ແລະ ພິມພາສາລາວກັບອີໂມຈິເຂົ້າເຄື່ອງໄດ້",
+     "ສຽງຂອງ Roblox ກັບມາເອງຫຼັງໂຮສຖືກລະບົບປິດ ແລະ ໂຮສປິດເອງເມື່ອລຶບເຄື່ອງສຸດທ້າຍ",
+     "ແກ້ແອັບເດັ້ງເມື່ອລະບົບເປີດແອັບກັບມາເບື້ອງຫຼັງ (Android 12 ຂຶ້ນໄປ) ແລະ ເມື່ອວາງເລກຍາວໆໃນຊ່ອງລິ້ງ ດຽວນີ້ວາງຂໍ້ຄວາມແຊຣ໌ທີ່ມີລິ້ງປົນຢູ່ໄດ້ເລີຍ",
+     "ກັບມາໜ້າເດີມແລ້ວຢູ່ຕຳແໜ່ງເດີມ ຂໍ້ຄວາມທີ່ພິມຄ້າງໄວ້ບໍ່ຫາຍ ແລະ ແກ້ຄຳແປທີ່ຜິດ ຫຼືຖືກຕັດໃນທຸກພາສາ"
+    ],
+    "my": [
+     "app တစ်ခုလုံး အပြင်အဆင်အသစ်: ခေါင်းစဉ်များ ပိုသေးပြီး ဖွင့်သည်နှင့် အကောင့်များနှင့် စက်များကို မြင်ရသည်၊ အခြေအနေကို အရင်ပြပြီး စာမျက်နှာတိုင်း ပုံစံတူသည်",
+     "စခရင်သေးသောဖုန်းများတွင် အပြည့်အဝ သုံးနိုင်သည်: dialog ခလုတ်များ စခရင်အပြင် မထွက်တော့ပါ၊ စာသားများ မပြတ်တော့ပါ၊ ကီးဘုတ်က စာရိုက်ကွက်ကို မဖုံးတော့ပါ။ အလျားလိုက်၊ tablet နှင့် စာလုံးကြီးများကိုလည်း ပံ့ပိုးသည်",
+     "virtual စက်များ ဖွင့်မရပါက \"boot လုပ်နေသည်\" တွင် ရပ်မနေဘဲ အကြောင်းရင်းကို ပြပြီး ထပ်စမ်းရန်၊ log ကြည့်ရန် သို့မဟုတ် ခွင့်ပြုရန် ခလုတ်များ ပေးသည်",
+     "command တစ်ခု ရပ်နေသဖြင့် စောင့်ကြည့်စနစ် ရပ်သွားခြင်းနှင့် process စာရင်း ဖတ်မရချိန် ဂိမ်းအားလုံး ပြန်ဖွင့်ခြင်းကို ပြင်ပြီး",
+     "မလိုအပ်ဘဲ rejoin လုပ်ခြင်း လျော့သွားသည်: အင်တာနက် ခဏပြတ်ခြင်း၊ heartbeat ဖိုင်ဟောင်း၊ ဂိမ်းဖွင့်ကာစ သို့မဟုတ် အကောင့်များစွာ စောင့်ကြည့်ချိန်",
+     "စက်များစွာ ဖွင့်ထားချိန် အခြေအနေနှင့် အစမ်းကြည့်ပုံများ မပြောင်းခြင်း၊ app ပိတ်ထားစဉ် ဖြစ်ရပ်များ မှတ်တမ်းတွင် မပါခြင်းကို ပြင်ပြီး",
+     "စခရင်ကြည့်ခြင်း: ငြိမ်နေသော စခရင်သည် စက္ကန့်အနည်းငယ်တိုင်း ပြန်မချိတ်တော့ပါ၊ video encoder ပြဿနာရှိသောဖုန်းသည် အခြားတစ်ခုသို့ ပြောင်းသုံးသည်၊ မြန်မာစာနှင့် emoji ကို စက်ထဲ ရိုက်နိုင်ပြီ",
+     "စနစ်က host ကို ပိတ်ပြီးနောက် Roblox အသံ ပြန်ရသည်၊ နောက်ဆုံးစက်ကို ဖျက်လျှင် host ကိုယ်တိုင် ပိတ်သည်",
+     "Android က app ကို နောက်ခံတွင် ပြန်ဖွင့်ချိန် (Android 12 နှင့်အထက်) နှင့် ဂဏန်းအလွန်ရှည်ကို link အဖြစ် ကူးထည့်ချိန် app ပိတ်သွားခြင်းကို ပြင်ပြီး။ link ပါသော မျှဝေစာ တစ်ခုလုံးကို ကူးထည့်နိုင်ပြီ",
+     "စာမျက်နှာသို့ ပြန်လာလျှင် နေရာနှင့် ရိုက်လက်စစာသား မပျောက်တော့ပါ၊ ဘာသာစကားအားလုံးတွင် မှားနေသော သို့မဟုတ် ပြတ်နေသော ဘာသာပြန်များကို ပြင်ပြီး"
+    ]
+   }
+  },
   {
    "id": "2026-12-20-force-resizable",
    "date": "2026-12-20",
@@ -338,33 +428,6 @@
      "မျက်နှာပြင်ပေါ်တွင် Roblox မရှိတော့သော virtual machine များ (ဥပမာ Bootstrap ပြန်စပြီး home သို့ ပြန်သွားလျှင်) ကို ကိုယ့်မျက်နှာပြင်ပေါ်တွင် Roblox ပြန်ဖွင့်ပေးမည်၊ ယခင်က app run နေဆဲဖြစ်၍ ဘာမှမလုပ်ခဲ့ပါ",
      "ဂိမ်းထဲရှိမရှိကို ဒေတာပမာဏဖြင့် မဆုံးဖြတ်တော့ပါ: ဖုန်းအမှန်တွင် တိုင်းကြည့်ရာ မမှန်ဘဲ ဂိမ်းထဲမရှိသော အကောင့်ကို \"ဂိမ်းထဲ\" ဟု ပြခဲ့သည်",
      "\"စစ်ဆေးမှုက မြင်ရသည်ကို ကြည့်မည်\" တွင် စက်တစ်ခုချင်း မျက်နှာပြင်ပေါ်တွင် Roblox ရှိမရှိနှင့် Roblox ၏ မည်သည့်အပိုင်းများ အလုပ်လုပ်နေသည်ကို ပြသည်"
-    ]
-   }
-  },
-  {
-   "id": "2026-11-24-netstats-fix",
-   "date": "2026-11-24",
-   "notes": {
-    "th": [
-     "อ่านปริมาณข้อมูลของแต่ละแอปได้แล้ว (รอบก่อนไปอ่านบรรทัดสถานะแทนตัวเลข) บัญชีที่ Roblox ไม่บอกที่อยู่เซิร์ฟเวอร์จะขึ้น \"ในเกม\" ได้ถูกต้อง"
-    ],
-    "en": [
-     "Per-app data counts are read correctly now (the last version read the status line instead of the numbers), so accounts whose Roblox doesn't name the server show \"In game\" properly"
-    ],
-    "zh": [
-     "现在能正确读取每个应用的数据量（上一版读到的是状态行而不是数字），不显示服务器地址的 Roblox 账号也能正确显示“游戏中”"
-    ],
-    "id": [
-     "Jumlah data tiap aplikasi kini terbaca dengan benar (versi sebelumnya membaca baris status, bukan angkanya), sehingga akun yang Roblox-nya tidak menyebut server tampil \"Dalam game\" dengan benar"
-    ],
-    "vi": [
-     "Đã đọc đúng lượng dữ liệu của từng ứng dụng (bản trước đọc nhầm dòng trạng thái thay vì con số), nên tài khoản có Roblox không cho biết máy chủ sẽ hiện \"Trong game\" đúng"
-    ],
-    "lo": [
-     "ອ່ານປະລິມານຂໍ້ມູນຂອງແຕ່ລະແອັບໄດ້ແລ້ວ (ຮອບກ່ອນໄປອ່ານແຖວສະຖານະແທນຕົວເລກ) ບັນຊີທີ່ Roblox ບໍ່ບອກທີ່ຢູ່ເຊີບເວີຈະຂຶ້ນ \"ໃນເກມ\" ໄດ້ຖືກຕ້ອງ"
-    ],
-    "my": [
-     "app တစ်ခုချင်း၏ ဒေတာပမာဏကို မှန်ကန်စွာ ဖတ်နိုင်ပြီ (ယခင်ဗားရှင်းက ကိန်းဂဏန်းအစား အခြေအနေစာကြောင်းကို ဖတ်ခဲ့သည်)၊ server မပြသော Roblox အကောင့်များ \"ဂိမ်းထဲ\" ဟု မှန်ကန်စွာ ပြမည်"
     ]
    }
   }
